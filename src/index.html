@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./css/output.css" rel="stylesheet"></rel>
+    <title>Tuto tailwind</title>
+
+    <style>
+
+        a {
+            background-color: #f9f9f9;
+            border: 1px solid #cccccc;
+        }
+
+        body{
+            font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            font-weight: 400;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #252525;
+
+        }
+p{
+    line-height: 1.4;
+}
+a {
+    font-weight: 600;
+}
+a:hover {
+    color: white;
+    background-color: #05052d;   
+}
+
+ul li {
+    position: relative;
+}
+
+ul li::after {
+    content: '';
+    width: 0;           /* départ à 0 */
+    height: 2px;        /* il faut une hauteur visible */
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    background-color: #e19016;
+    transition: width 0.3s ease-out; /* animation douce au lieu de keyframes */
+}
+
+/* Quand on hover sur le li, la barre s’étend */
+ul li:hover::after {
+    width: 100%;
+}
+
+
+    </style>
+</head>
+<body>
+    <header >
+      <nav class="bg-gray-900 py-4 flex ">
+        <div class="w-1/2  flex justify-center items-center">
+        <img class="max-w-36 max-h-10" src="assets/images/Image déposée (3).png"/>
+        </div>
+        <div class="">
+        <ul class="text-white  font-medium  text-sm flex flex-row  m-5 gap-3">
+          
+            <li class=" ">Templated</li>
+            <li class=" ">About</li>
+            <li class=" ">Responseible Gambling</li>
+            <li class=" ">Contact</li>
+        </ul>
+    </div>
+      </nav>
+    </header>
+   
+    <main >
+    <div class=" ml-auto md:ml-70 md:mr-110 mr-auto my-8 md:min-w-150 min-w-80" >
+
+<div class="mb-10 flex justify-end ">
+    <img src="assets/images/Image déposée (2).png" alt="" class=" w-3xs mr-20 ">
+</div>
+<div class="mb-1 flex justify-center">
+    <img src="assets/images/Image déposée.png" alt="" class=" max-w-1xs w-xs">
+
+</div>
+<div class="flex flex-col gap-4 leading-6 text-5 ">
+    <h3 class="text-xl font-extrabold text-gray-800 md:mb-3 text-center">Welcome to TEMPLATED – Your Trusted Guide for Online Gambling & Digital Tools
+
+</h3>
+    <p>Templated is a comprehensive knowledge platform offering expertly researched content on online gambling and free digital tools. Our database includes up-to-date, unbiased reviews of licensed online casinos, detailed comparisons of global payment methods, and clear explanations of bonus terms, regulatory standards, and responsible gaming practices.</p>
+    <p>Designed to support players, affiliates, and developers alike, Templated combines authoritative gambling expertise with practical digital resources. Every guide and comparison is written and reviewed by industry professionals to ensure accuracy, transparency, and real-world relevance.</p>
+<p>What sets Templated apart is our dual focus: encyclopedic coverage of the regulated gambling industry and a long-standing commitment to empowering digital creators. Whether you’re a casino player seeking the safest welcome bonuses, an affiliate looking for accurate regulatory breakdowns, or a developer in need of modern design assets, you’ll find expert-reviewed, unbiased content you can trust. Always free, always transparent, and always created by professionals who care about quality.</p>
+    <p class="text-center">Explore your region below to get started</p>
+</div>
+
+
+<div class="flex mt-10 gap-4 justify-center">
+<a href="" class=" w-40 h-14 flex items-center rounded-xl border justify-center shadow-md">New zeland</a>
+<a href="" class=" w-40 h-14 flex items-center rounded-xl border justify-center shadow-md"><button>Canada</button></a>
+<a href="" class=" w-40 h-14 flex items-center rounded-xl border justify-center shadow-md"><button>Deutchland</button></a>
+<a href="" class=" w-40 h-14 flex items-center rounded-xl border justify-center shadow-md"><button>Coming soon</button></a>
+
+
+</div>
+
+<div>
+
+</div>
+
+    </div>
+</main>
+
+    <footer class="flex flex-col justify-center items-center mt-15 text-sm">
+            <p>2025 © Templated.co | Erik King | About | Contact | How We Rate | T&Cs | Privacy Policy | Responsible Gambling | Support | Sitemap</p>
+            <p>Address: Emancipatie Boulevard 32, Willemstad, Antille Olandesi P.O. Box 7, Curaçao </p>
+            <img src="assets/images/18-plus.svg" alt="" class="max-w-12 my-5">
+    </footer>
+
+    <p></p>
+</body>
+</html>
+
